@@ -19,6 +19,14 @@ jobs:
       - run: gh workflow run uptime.yml -R "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Сводка раз в час, графики раз в сутки
+        run: |
+          [ $(date -u +%M) -lt 5 ] || exit 0
+          gh workflow run summary.yml -R "$GITHUB_REPOSITORY"
+          gh workflow run response-time.yml -R "$GITHUB_REPOSITORY"
+          [ $(date -u +%H) = 00 ] && gh workflow run graphs.yml -R "$GITHUB_REPOSITORY" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
       - if: always()
         run: gh workflow run heartbeat.yml -R "$GITHUB_REPOSITORY"
         env:
