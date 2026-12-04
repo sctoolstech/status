@@ -1,0 +1,25 @@
+# Расписание GitHub в этой организации не срабатывает, поэтому проверки
+# запускаются цепочкой: подождать 5 минут, запустить Uptime CI и себя же.
+name: Heartbeat
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+concurrency:
+  group: heartbeat
+  cancel-in-progress: false
+permissions:
+  actions: write
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: sleep 285
+      - run: gh workflow run uptime.yml -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: always()
+        run: gh workflow run heartbeat.yml -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
