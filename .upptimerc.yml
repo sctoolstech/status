@@ -6,10 +6,6 @@ sites:
     url: https://sctools.tech
   - name: Аукцион
     url: https://auction.sctools.tech
-  - name: Сканер
-    url: https://go.sctools.tech
-  - name: Подбор артефактов
-    url: https://optimizer.sctools.tech
 
 commitMessages:
   commitAuthorName: "sctools"
