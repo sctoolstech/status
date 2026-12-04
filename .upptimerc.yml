@@ -1,0 +1,26 @@
+owner: sctoolstech
+repo: status
+
+sites:
+  - name: Сайт
+    url: https://sctools.tech
+  - name: Аукцион
+    url: https://auction.sctools.tech
+  - name: Сканер
+    url: https://go.sctools.tech
+  - name: Подбор артефактов
+    url: https://optimizer.sctools.tech
+
+commitMessages:
+  commitAuthorName: "sctools"
+  commitAuthorEmail: "status@sctools.tech"
+
+status-website:
+  cname: status.sctools.tech
+  logoUrl: https://sctools.tech/icons/apple-touch-favicon.png
+  name: SC Tools
+  introTitle: "Статус SC Tools"
+  introMessage: Проверка каждые 5 минут.
+  navbar:
+    - title: Статус
+      href: /
