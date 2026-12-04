@@ -12,7 +12,6 @@ commitMessages:
   commitAuthorEmail: "status@sctools.tech"
 
 status-website:
-  cname: status.sctools.tech
   logoUrl: https://sctools.tech/icons/apple-touch-favicon.png
   name: SC Tools
   introTitle: "Статус SC Tools"
