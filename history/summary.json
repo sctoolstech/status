@@ -30,17 +30,19 @@
     "url": "https://auction.sctools.tech",
     "icon": "https://icons.duckduckgo.com/ip3/auction.sctools.tech.ico",
     "slug": "aukczion",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 581,
-    "timeDay": 653,
-    "timeWeek": 635,
+    "timeDay": 649,
+    "timeWeek": 634,
     "timeMonth": 581,
     "timeYear": 581,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 5
+    }
   }
 ]
