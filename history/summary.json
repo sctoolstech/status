@@ -4,17 +4,17 @@
     "url": "https://sctools.tech",
     "icon": "https://icons.duckduckgo.com/ip3/sctools.tech.ico",
     "slug": "sajt",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.91%",
     "uptimeYear": "99.91%",
-    "time": 1530,
-    "timeDay": 983,
-    "timeWeek": 1203,
-    "timeMonth": 1530,
-    "timeYear": 1530,
+    "time": 1529,
+    "timeDay": 985,
+    "timeWeek": 1202,
+    "timeMonth": 1529,
+    "timeYear": 1529,
     "dailyMinutesDown": {
       "2026-12-04": 0,
       "2026-12-05": 0,
@@ -26,7 +26,8 @@
       "2026-12-15": 0,
       "2026-12-16": 1,
       "2026-12-17": 0,
-      "2026-12-24": 0
+      "2026-12-24": 0,
+      "2026-12-26": 1
     }
   },
   {
